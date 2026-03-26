@@ -1,0 +1,5 @@
+{
+  "name": "ZenTrader: Automated Trading Bot",
+  "description": "Uma plataforma de trading automatizado que permite configurar estratégias e lucrar sem precisar acompanhar os gráficos constantemente.",
+  "requestFramePermissions": []
+}
